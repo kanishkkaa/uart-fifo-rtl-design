@@ -74,4 +74,4 @@ This project helped in understanding:
 
 # Author
 Kanishka Rathaur 
-VLSI RTL Design & Verification Enthusiast
+
